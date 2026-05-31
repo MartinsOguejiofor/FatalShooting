@@ -1,0 +1,14 @@
+The dataset was obatined from data.world through this link https://data.world/data-society/fatal-police-shootings 
+
+BRIEF DESCRIPTION
+This dataset shows civilians that were shot and killed by on-duty police officers from 2015 - present and is auto-synced daily
+
+RELEVANT FEATURE DESCRIPTION
+
+ARMED: This feature identifies if the subject of each data point was armed at the time of the incident or not.
+Age: This is the age of the subject that is present in the government database at the time of death.
+GENDER: This shows the gender of each subject, with Male depicted as M, and Female depicted as F.
+SIGNS_OF_MENTAL_ILLNESS:  This feature identifies if the subject was diagnosed or thought of to be suffering from mental illness at the time of event.
+THREAT_LEVEL: This features shows the level of threat that the subject posed to either the police or civilians around the vicinity, 
+and if the subject was attacked anyone (police or civilian) or not.
+FLEE: This feature shows and indentifies if the subject fled or tried to escape from the police when being confronted at the time of crime.
